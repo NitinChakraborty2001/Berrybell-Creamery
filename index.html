@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Berrybell Creamery</title>
+    <link rel="icon" type="image/png" href="Assets/Favicon.png" />
+    <link rel="stylesheet" href="Assets/CSS/Style.css" />
+  </head>
+
+  <body>
+    <main class="scene">
+      <div class="stage" id="stage">
+        <div class="video-stack" id="vstack"></div>
+        <div class="word-mask" id="wordMask">
+          <div class="word-inner" id="wordInner">
+            <div class="word-text" id="word" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="fx" id="pillFx">
+          <div class="reveal r5 pill-wrap">
+            <div class="preview-pill" id="pill" aria-live="polite">
+              Preview · Empty jar
+            </div>
+          </div>
+        </div>
+        <div class="fx" id="scaleFx">
+          <div class="ml-scale reveal r7" id="mlScale" aria-hidden="true">
+            <div class="ml-track"></div>
+            <div class="ml-tick" style="top: 0"></div>
+            <div class="ml-label top" style="top: 0">350 ML</div>
+            <div class="ml-tick" style="top: 14.29%"></div>
+            <div class="ml-label" style="top: 14.29%">300</div>
+            <div class="ml-tick" style="top: 42.86%"></div>
+            <div class="ml-label" style="top: 42.86%">200</div>
+            <div class="ml-tick" style="top: 71.43%"></div>
+            <div class="ml-label" style="top: 71.43%">100</div>
+            <div class="ml-fill" id="mlFill"></div>
+          </div>
+        </div>
+        <div class="layer-list fx" id="layers" aria-hidden="true"></div>
+        <div
+          class="jar-hit"
+          id="jarHit"
+          role="button"
+          tabindex="0"
+          aria-label="Add granola"
+        ></div>
+      </div>
+
+      <div class="arc-layer fx" id="arcFx">
+        <div class="arc-line" id="arcLine" aria-hidden="true"></div>
+        <div id="nodes"></div>
+      </div>
+
+      <div class="card fx" id="cardFx">
+        <div class="reveal r6">
+          <div class="card-title">
+            <span class="td" aria-hidden="true"></span>
+            <h2 id="cTitle">Granola</h2>
+            <span class="chip-opt">OPTIONAL</span>
+          </div>
+          <div class="card-spec" id="cSpec">House-Made Granola · 60 Grams</div>
+          <button type="button" class="pill" id="cBtn">
+            <span id="cBtnText">Add Granola</span
+            ><span class="tag" id="cTag">+ $1.20</span>
+          </button>
+          <button type="button" class="skip" id="skip">
+            Finish Without Crunch →
+          </button>
+        </div>
+      </div>
+
+      <section
+        class="receipt"
+        id="receipt"
+        aria-label="Order summary and status"
+      >
+        <div class="pane sum" id="paneSum">
+          <div class="eyebrow">ORDER SUMMARY &rarr;</div>
+          <h3 class="rh">Your Parfait, Composed!</h3>
+          <div class="rlist" id="rlist"></div>
+          <div class="rtot">
+            <span class="l">TOTAL</span><span class="rtotal" id="rtotal"></span>
+          </div>
+          <button type="button" class="pill full" id="order">
+            Place Order →
+          </button>
+        </div>
+        <div class="pane serve" id="paneServe">
+          <div class="eyebrow">ORDER #0427</div>
+          <h3 class="rh rh-serve">Serving…</h3>
+          <p class="rcopy">
+            Your parfait is being layered at the counter, the same way you built
+            it! Ready in approx 3 minutes.
+          </p>
+          <div class="prog"><i></i></div>
+          <button type="button" class="pill full" id="another">
+            Build Another ↺
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <header>
+      <div class="logo reveal r1">Berrybell Creamery</div>
+      <div class="fx">
+        <div class="tagline reveal r2">
+          • Real Fruit / Greek Yogurt / Goodness
+        </div>
+      </div>
+      <div class="fx steps-fx">
+        <div class="steps reveal r3" id="steps" aria-hidden="true"></div>
+      </div>
+      <div class="right reveal r4">
+        <div class="counter fx" id="counter">01/07</div>
+        <div class="price" id="price" aria-live="polite"></div>
+        <button
+          type="button"
+          class="rbtn"
+          id="play"
+          aria-label="Autoplay"
+        ></button>
+        <button type="button" class="rbtn" id="reset" aria-label="Reset">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M20 12a8 8 0 1 1-2.34-5.66" />
+            <path d="M20 4v5h-5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="ring" id="ring" aria-hidden="true"></div>
+
+    <script src="Assets/JavaScript/Script.js" defer></script>
+  </body>
+</html>
